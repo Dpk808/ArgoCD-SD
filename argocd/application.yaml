@@ -6,7 +6,6 @@ metadata:
 spec:
   project: default
   source:
-    # Replace YOUR_USERNAME with your GitHub username.
     repoURL: https://github.com/Dpk808/ArgoCD-SD.git
     targetRevision: main
     path: kubernetes
